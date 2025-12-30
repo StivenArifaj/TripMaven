@@ -5,7 +5,7 @@ import { componentTagger } from "lovable-tagger";
 
 // https://vitejs.dev/config/
 export default defineConfig(({ mode }) => ({
-  base: "/trip-maven-mobile/", // Must match GitHub repo name
+  base: "/TripMaven/", // Must match GitHub repo name
   server: {
     host: "::",
     port: 8080,
